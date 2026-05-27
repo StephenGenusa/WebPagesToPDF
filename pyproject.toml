@@ -1,0 +1,8 @@
+[project]
+name = "webpages2pdf"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "playwright>=1.60.0",
+    "pymupdf>=1.27.2.3",
+]
